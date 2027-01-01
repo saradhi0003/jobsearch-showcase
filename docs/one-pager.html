@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600" />
+    <title>Job Command Center · one-page overview</title>
+    <style>
+      :root {
+        --navy: #0b1b33;
+        --navy-2: #122744;
+        --card: #173056;
+        --ink: #f4f7fb;
+        --muted: #c5d0e0;
+        --yellow: #ffd24a;
+        --line: #2a4570;
+        --live: #1f9d55;
+        --next: #d0891a;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: var(--navy); color: var(--ink); }
+      body {
+        width: 1600px;
+        font-family: "Noto Sans", "Noto Sans Telugu", "Segoe UI", sans-serif;
+        padding: 36px 40px 40px;
+      }
+      header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 22px; }
+      h1 { margin: 0; font-size: 42px; letter-spacing: -0.03em; }
+      h1 span { color: var(--yellow); }
+      .sub { color: var(--muted); font-size: 18px; margin-top: 6px; }
+      .pills { display: flex; gap: 8px; }
+      .pill { border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 800; letter-spacing: 0.04em; }
+      .pill.live { background: var(--live); color: #fff; }
+      .pill.next { background: var(--next); color: #1a1204; }
+      .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 20px 22px 18px;
+      }
+      .card.wide { grid-column: 1 / -1; }
+      .num {
+        display: inline-flex;
+        width: 28px; height: 28px;
+        border-radius: 50%;
+        background: var(--yellow);
+        color: #1a1404;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        margin-right: 8px;
+      }
+      h2 { margin: 0 0 10px; font-size: 22px; }
+      p, li { color: var(--muted); font-size: 16px; line-height: 1.45; }
+      ul { margin: 0; padding-left: 18px; }
+      .flow {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-top: 8px;
+      }
+      .step {
+        background: var(--navy-2);
+        border-radius: 16px;
+        padding: 12px;
+        min-height: 92px;
+      }
+      .step strong { display: block; color: var(--ink); margin-bottom: 4px; }
+      .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .box { background: var(--navy-2); border-radius: 14px; padding: 12px; }
+      .box h3 { margin: 0 0 6px; font-size: 16px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Job Command Center</h1>
+        <div class="sub">A job-search dashboard with a scored feed · public showcase</div>
+      </div>
+      <div class="pills">
+        <span class="pill live">LIVE</span>
+        <span class="pill next">NEXT</span>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2><span class="num">1</span>What it is</h2>
+        <p>Job Command Center tracks job applications on a Kanban pipeline and keeps a scored feed of matching postings, refreshed on a schedule, with flags for what is new.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="num">2</span>How it works at a glance</h2>
+        <div class="flow">
+          <div class="step"><strong>Fetch</strong>Public job boards and career sites.</div>
+          <div class="step"><strong>Score</strong>Each posting is scored against a target profile.</div>
+          <div class="step"><strong>Filter</strong>Role type, location and minimum score.</div>
+          <div class="step"><strong>Show</strong>Pipeline, live feed and source status.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="num">3</span>Features</h2>
+        <ul>
+          <li>Pipeline from Saved to Offer or Rejected</li>
+          <li>Follow-up reminders within 48 hours</li>
+          <li>Scored feed with NEW flags</li>
+          <li>Source status, with cached and skipped sources</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="num">4</span>Built with</h2>
+        <ul>
+          <li>One static web page</li>
+          <li>A Python feed builder</li>
+          <li>A scheduled job that refreshes the feed</li>
+          <li>This repo: a demo with synthetic postings</li>
+        </ul>
+      </section>
+
+      <section class="card wide">
+        <h2><span class="num">5</span>What's live vs next</h2>
+        <div class="two">
+          <div class="box">
+            <h3><span class="pill live">LIVE</span></h3>
+            <p>Pipeline tracking, hourly scored feed, and source health.</p>
+          </div>
+          <div class="box">
+            <h3><span class="pill next">NEXT</span></h3>
+            <p>A public demo with fictional companies and applications.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

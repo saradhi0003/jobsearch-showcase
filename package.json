@@ -1,0 +1,12 @@
+{
+  "name": "jobsearch-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public-safe demo of Job Command Center, a job-search dashboard, with synthetic data.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test",
+    "one-pager": "node docs/render-one-pager.mjs"
+  },
+  "license": "MIT"
+}
