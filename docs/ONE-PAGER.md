@@ -52,8 +52,8 @@ python3 -m http.server 8080
 
 - Pipeline tracking, hourly scored feed, and source health in the private app (high level only)
 - This public-safe showcase: pipeline board, scored sample feed, and sample source status
+- A walkthrough recording of the real app
 
 **Next**
 
 - A hosted public demo with fictional companies and applications (coming soon)
-- A walkthrough recording of the real app
