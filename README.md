@@ -14,7 +14,11 @@ This repository is a **public-safe showcase**: a static demo with synthetic post
 
 Coming soon.
 
-<!-- walkthrough: pending real-app recording -->
+## Walkthrough
+
+[![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/jobsearch-showcase/blob/main/docs/demo/walkthrough.mp4)
+
+Recorded from the public demo (synthetic data). It shows the application pipeline from saved to offer or rejected, sample postings scored against a sample profile, and sample sources.
 
 Until a hosted demo is published, run the showcase locally with the [Quickstart](#quickstart).
 
