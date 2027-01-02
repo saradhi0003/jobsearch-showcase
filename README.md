@@ -18,7 +18,7 @@ Coming soon.
 
 [![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/jobsearch-showcase/blob/main/docs/demo/walkthrough.mp4)
 
-Recorded from the public demo (synthetic data). It shows the application pipeline from saved to offer or rejected, sample postings scored against a sample profile, and sample sources.
+This walkthrough was recorded from the showcase app running locally with synthetic data. It shows the application pipeline from saved to offer or rejected, sample postings scored against a sample profile, and sample sources.
 
 Until a hosted demo is published, run the showcase locally with the [Quickstart](#quickstart).
 
@@ -120,7 +120,6 @@ Do not paste real applications, recruiter mail, tokens, or personal job-search d
 ## Roadmap
 
 - Publish a hosted demo of this showcase (coming soon)
-- Add a walkthrough recording of the real app
 - Keep this repository public-safe: synthetic data, no private feed builder, no personal job-search records
 
 ## One-pager
